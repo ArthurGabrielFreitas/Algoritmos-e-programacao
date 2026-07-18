@@ -1,0 +1,9 @@
+João Silva
+2023-10-27
+Camiseta
+29.90
+2
+Calça
+99.50
+1
+fim
